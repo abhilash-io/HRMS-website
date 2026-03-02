@@ -1,0 +1,17 @@
+# Python
+fastapi-app/.venv/
+fastapi-app/__pycache__/
+*.pyc
+*.db
+
+# Node
+react-app/node_modules/
+react-app/dist/
+
+# Env
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
